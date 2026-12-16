@@ -7,7 +7,7 @@ license=('MIT')
 url="https://github.com/Xgames123/$pkgname"
 maintainer="ldev <ldev dot eu dot org>"
 section="vcs"
-arch=('any')
+arch=('x86_64')
 
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
 conflicts=("git-credential-pass-git")
